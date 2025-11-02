@@ -11,9 +11,15 @@ Veri Kaynağı: https://www.kaggle.com/code/yusufbilaldirav/random-forest-car-de
 
 Veri Seti Özellikleri:
 year: Aracın üretim yılı (Özellik mühendisliği için kullanıldı)
+
 selling_price: Aracın satış fiyatı (Hedef Değişken - y)
+
 km_driven: Aracın yaptığı kilometre
+
 fuel: Yakıt türü (Diesel, Petrol, vb.)
+
 seller_type: Satıcı türü (Individual, Dealer, vb.)
+
 transmission: Vites türü (Manual, Automatic)
+
 owner: Kaçıncı sahibi olduğu (First Owner, Second Owner, vb.)
